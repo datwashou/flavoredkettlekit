@@ -38,16 +38,36 @@ void bit_flip() {
     (void)flipped;
 }
 
+void arithmetic_sum() {
+    int first = 3, diff = 4, count = 9;
+    int last = first + diff * (count - 1);
+    int total = (first + last) * count / 2;
+    (void)total;
+}
+
+void gcd_triple() {
+    int a = 24, b = 36, c = 60;
+    int g = a;
+    for (int d = g; d >= 1; --d) {
+        if (a % d == 0 && b % d == 0 && c % d == 0) { g = d; break; }
+    }
+    (void)g;
+}
+
 extern "C" int calm_lantern();
-extern "C" void still_orbit();
-extern "C" void swift_quartz();
+extern "C" void verdant_hollow();
+extern "C" void silver_hollow();
+extern "C" void sable_beacon();
 
 int main() {
     count_multiples();
     parity_count();
     text_contains();
     bit_flip();
-    still_orbit();
-    swift_quartz();
+    arithmetic_sum();
+    gcd_triple();
+    verdant_hollow();
+    silver_hollow();
+    sable_beacon();
     return calm_lantern();
 }
